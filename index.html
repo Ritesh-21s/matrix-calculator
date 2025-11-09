@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><h1>Matrix Calculator</h1></center>
+    <div class="flex-container">
+        <div class="matrix-flex-box">
+            <div class="matrix-a">
+                    <h3 style="
+                        color:rgb(17, 100, 245);
+                        margin:0px;
+                        margin-top:8px;
+                        ">Matrix A</h3>
+                    <p class="matrix-dimensions">Number of rows : <input class="matrix-input js-matrix-input-rows"></p>
+                    <p class="matrix-dimensions">Number of columns : <input class="matrix-input js-matrix-input-columns"></p>
+                    <button class="create-matrix-button" onclick="
+                    matrix_grid();
+                    ">Create matrix</button>
+                    <div class="js-matrix-grid matrix-grid"></div>    
+                    <div class="js-operations-grid operations-grid"></div>
+                    
+
+            </div>
+        <div class="js-result result-div"></div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
